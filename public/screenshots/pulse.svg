@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#EADDD3"/>
+  <rect x="140" y="90" width="920" height="620" rx="20" fill="#FFFFFF" stroke="#E3DCCB"/>
+  <circle cx="188" cy="138" r="6" fill="#E3DCCB"/>
+  <circle cx="212" cy="138" r="6" fill="#E3DCCB"/>
+  <circle cx="236" cy="138" r="6" fill="#E3DCCB"/>
+  <rect x="140" y="160" width="920" height="1" fill="#E3DCCB"/>
+  <rect x="180" y="200" width="280" height="180" rx="14" fill="#F7F2E8" stroke="#E3DCCB"/>
+  <text x="210" y="260" font-family="system-ui, sans-serif" font-size="15" fill="#6F675C">Active users</text>
+  <text x="210" y="330" font-family="Georgia, serif" font-size="58" fill="#262220">48,203</text>
+  <rect x="520" y="200" width="180" height="180" rx="14" fill="#F7F2E8" stroke="#E3DCCB"/>
+  <text x="550" y="260" font-family="system-ui, sans-serif" font-size="15" fill="#6F675C">Retention</text>
+  <text x="550" y="330" font-family="Georgia, serif" font-size="58" fill="#262220">62%</text>
+  <rect x="760" y="200" width="260" height="180" rx="14" fill="#F7F2E8" stroke="#E3DCCB"/>
+  <text x="790" y="260" font-family="system-ui, sans-serif" font-size="15" fill="#6F675C">Weekly growth</text>
+  <text x="790" y="330" font-family="Georgia, serif" font-size="58" fill="#4F7A48">+12.4%</text>
+  <rect x="180" y="420" width="840" height="240" rx="14" fill="#F7F2E8" stroke="#E3DCCB"/>
+  <path d="M210 600 C300 540 360 580 430 520 C520 445 590 500 670 430 C750 360 830 400 990 330" stroke="#4F7A48" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="670" cy="430" r="8" fill="#4F7A48"/>
+</svg>

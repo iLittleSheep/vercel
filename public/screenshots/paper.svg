@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#DCE5D5"/>
+  <rect x="140" y="90" width="920" height="620" rx="20" fill="#FFFFFF" stroke="#E3DCCB"/>
+  <circle cx="188" cy="138" r="6" fill="#E3DCCB"/>
+  <circle cx="212" cy="138" r="6" fill="#E3DCCB"/>
+  <circle cx="236" cy="138" r="6" fill="#E3DCCB"/>
+  <rect x="140" y="160" width="920" height="1" fill="#E3DCCB"/>
+  <text x="260" y="230" font-family="Georgia, serif" font-size="56" fill="#262220">A calmer way to write.</text>
+  <rect x="260" y="280" width="480" height="12" rx="6" fill="#E3DCCB"/>
+  <rect x="260" y="310" width="400" height="12" rx="6" fill="#E3DCCB"/>
+  <rect x="260" y="340" width="440" height="12" rx="6" fill="#E3DCCB"/>
+  <rect x="260" y="420" width="680" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="260" y="450" width="640" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="260" y="480" width="660" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="260" y="510" width="580" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="260" y="540" width="620" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="260" y="570" width="460" height="14" rx="7" fill="#F0ECE2"/>
+  <rect x="820" y="610" width="180" height="48" rx="24" fill="#4F7A48"/>
+  <text x="910" y="641" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#FFFFFF">Publish</text>
+</svg>

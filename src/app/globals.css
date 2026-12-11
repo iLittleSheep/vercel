@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f2e8;
+  --color-card: #ffffff;
+  --color-ink: #262220;
+  --color-inksoft: #6f675c;
+  --color-inkdark: #141312;
+  --color-moss: #4f7a48;
+  --color-line: #e3dccb;
+
+  --font-display: var(--font-instrument), "Instrument Serif", serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
+
+  --shadow-float: 0 24px 60px -24px rgba(20, 19, 18, 0.28);
+  --shadow-soft: 0 1px 2px rgba(20, 19, 18, 0.04);
+
+  --radius-card: 16px;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-padding-top: 6rem;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-moss);
+  color: #ffffff;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Shared text rhythm */
+.prose-article {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-ink);
+  max-width: 68ch;
+}
+
+.prose-article > * + * {
+  margin-top: 1.25em;
+}
+
+.prose-article h1,
+.prose-article h2,
+.prose-article h3 {
+  font-family: var(--font-display);
+  color: var(--color-inkdark);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.prose-article h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-top: 0.5em;
+}
+
+.prose-article h2 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  margin-top: 2em;
+}
+
+.prose-article h3 {
+  font-size: 1.25rem;
+  margin-top: 1.75em;
+}
+
+.prose-article p {
+  max-width: 68ch;
+}
+
+.prose-article a {
+  color: var(--color-moss);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(79, 122, 72, 0.35);
+}
+
+.prose-article strong {
+  color: var(--color-inkdark);
+  font-weight: 600;
+}
+
+.prose-article ul,
+.prose-article ol {
+  padding-left: 1.4em;
+}
+
+.prose-article ul {
+  list-style: disc;
+}
+
+.prose-article ol {
+  list-style: decimal;
+}
+
+.prose-article li + li {
+  margin-top: 0.5em;
+}
+
+.prose-article blockquote {
+  border-left: 2px solid var(--color-moss);
+  padding-left: 1.25em;
+  color: var(--color-inksoft);
+  font-family: var(--font-display);
+  font-size: 1.25em;
+  line-height: 1.4;
+}
+
+.prose-article code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: rgba(20, 19, 18, 0.06);
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  padding: 0.1em 0.4em;
+}
+
+.prose-article pre {
+  background: var(--color-inkdark);
+  color: #f7f2e8;
+  border-radius: 12px;
+  padding: 1.25em;
+  overflow-x: auto;
+  font-size: 0.85em;
+  line-height: 1.6;
+}
+
+.prose-article pre code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.prose-article hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 2.5em 0;
+}
+
+.prose-article img {
+  border-radius: 12px;
+  border: 1px solid var(--color-line);
+}
+
+/* Scroll progress bar */
+.scroll-progress {
+  transform-origin: 0 50%;
+}
+
+/* Reusable utility for the thin outlined caption card */
+.figure-card {
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-card);
+}
