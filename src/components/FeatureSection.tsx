@@ -71,6 +71,8 @@ export default function FeatureSection({ feature }: { feature: Feature }) {
         <img
           src={feature.image}
           alt={feature.imageAlt}
+          width={1200}
+          height={800}
           className="block h-auto w-full"
         />
       </div>

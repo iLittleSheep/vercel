@@ -70,6 +70,8 @@ export default function ProductsShowcase() {
                   <img
                     src={product.screenshot}
                     alt={`${product.name} screenshot`}
+                    width={1200}
+                    height={800}
                     className="block h-auto w-full"
                   />
                 </div>

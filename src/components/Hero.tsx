@@ -69,6 +69,8 @@ export default function Hero() {
           <img
             src="/screenshots/paper.svg"
             alt="Paper writing app screenshot"
+            width={1200}
+            height={800}
             className="block h-auto w-full"
           />
         </div>
