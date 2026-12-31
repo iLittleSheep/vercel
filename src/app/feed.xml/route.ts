@@ -1,4 +1,5 @@
 import { articleMeta } from "@/content/articles/data";
+import { baseUrl } from "@/lib/base-url";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -8,8 +9,8 @@ export function GET() {
     .map(
       (article) => `    <item>
       <title><![CDATA[${article.title}]]></title>
-      <link>${site.baseUrl}/articles/${article.slug}</link>
-      <guid isPermaLink="true">${site.baseUrl}/articles/${article.slug}</guid>
+      <link>${baseUrl}/articles/${article.slug}</link>
+      <guid isPermaLink="true">${baseUrl}/articles/${article.slug}</guid>
       <pubDate>${new Date(article.dateISO).toUTCString()}</pubDate>
       <description><![CDATA[${article.excerpt}]]></description>
     </item>`
@@ -20,10 +21,10 @@ export function GET() {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${site.title}</title>
-    <link>${site.baseUrl}</link>
+    <link>${baseUrl}</link>
     <description>${site.description}</description>
     <language>en</language>
-    <atom:link href="${site.baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
 ${items}
   </channel>
 </rss>`;

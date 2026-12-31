@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { site } from "@/lib/site";
 
 const links = [
   { label: "GlyphVoice", href: "/#glyphvoice" },
@@ -18,10 +19,11 @@ export default function Nav() {
       <nav className="mx-auto flex max-w-3xl items-center justify-between rounded-full border border-line bg-paper/75 py-2 pl-5 pr-2 shadow-soft backdrop-blur-xl">
         <Link
           href="/"
+          lang="zh-CN"
           className="font-display text-[22px] leading-none text-inkdark"
           onClick={() => setOpen(false)}
         >
-          Paper
+          {site.name}
         </Link>
 
         <div className="hidden items-center gap-7 md:flex">

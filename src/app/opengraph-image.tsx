@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
             width: "100%",
           }}
         >
-          <div style={{ fontSize: 28, color: "#262220" }}>Paper</div>
+          <div style={{ fontSize: 28, color: "#262220" }}>{site.name}</div>
           <div
             style={{
               fontSize: 20,
@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
               textTransform: "uppercase",
             }}
           >
-            {site.author}
+            Software and articles
           </div>
         </div>
 

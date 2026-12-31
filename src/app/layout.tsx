@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { fontVariables } from "@/lib/fonts";
+import { baseUrl } from "@/lib/base-url";
 import { site } from "@/lib/site";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollProgress from "@/components/ScrollProgress";
@@ -8,10 +9,10 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.baseUrl),
+  metadataBase: new URL(baseUrl),
   title: {
     default: site.title,
-    template: "%s · Paper",
+    template: `%s · ${site.name}`,
   },
   description: site.description,
   authors: [{ name: site.author }],
@@ -19,8 +20,8 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     type: "website",
-    url: site.baseUrl,
-    siteName: "Paper",
+    url: baseUrl,
+    siteName: site.name,
     locale: "en_US",
   },
   twitter: {
