@@ -3,7 +3,9 @@ import { products } from "@/lib/products";
 import Reveal from "./Reveal";
 
 export default function ProductsShowcase() {
-  const rest = products.filter((p) => p.slug !== "paper");
+  // GlyphVoice and Paper have their own sections higher up the page.
+  const featured = ["glyphvoice", "paper"];
+  const rest = products.filter((p) => !featured.includes(p.slug));
 
   return (
     <section id="products" className="px-4 py-24 md:py-32">
@@ -29,7 +31,7 @@ export default function ProductsShowcase() {
                 delay={0.05}
               >
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-inksoft">
-                  {String(index + 2).padStart(2, "0")}
+                  {String(index + featured.length + 1).padStart(2, "0")}
                 </p>
                 <h3 className="font-display mt-4 text-[clamp(28px,3.4vw,48px)] leading-[1.05] tracking-[-0.015em] text-inkdark">
                   {product.name}
@@ -66,14 +68,16 @@ export default function ProductsShowcase() {
                   className="figure-card overflow-hidden shadow-float"
                   style={{ backgroundColor: product.accentSoft }}
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={product.screenshot}
-                    alt={`${product.name} screenshot`}
-                    width={1200}
-                    height={800}
-                    className="block h-auto w-full"
-                  />
+                  {product.screenshot ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={product.screenshot}
+                      alt={`${product.name} screenshot`}
+                      width={1200}
+                      height={800}
+                      className="block h-auto w-full"
+                    />
+                  ) : null}
                 </div>
                 <p className="font-mono mt-4 text-[11px] uppercase tracking-[0.18em] text-inksoft">
                   {product.figure}

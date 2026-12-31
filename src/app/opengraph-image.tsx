@@ -56,7 +56,7 @@ export default function OpenGraphImage() {
               maxWidth: 900,
             }}
           >
-            Write in a calm, focused space.
+            Dictation that reads the page first.
           </div>
           <div
             style={{
@@ -65,7 +65,7 @@ export default function OpenGraphImage() {
               color: "#6F675C",
             }}
           >
-            Software, articles, and small useful things.
+            GlyphVoice for Mac, plus articles and small useful things.
           </div>
         </div>
 

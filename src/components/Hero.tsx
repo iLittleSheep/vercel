@@ -3,12 +3,16 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { flagship } from "@/lib/products";
+import GlyphVoiceDemo from "./GlyphVoiceDemo";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden px-4 pb-24 pt-40 md:pt-48">
+    <section
+      id="glyphvoice"
+      className="relative overflow-hidden px-4 pb-16 pt-36 md:pb-20 md:pt-44"
+    >
       <div className="mx-auto max-w-5xl text-center">
         <motion.p
           initial={{ opacity: 0, y: 24 }}
@@ -16,7 +20,7 @@ export default function Hero() {
           transition={{ duration: 0.6, ease }}
           className="font-mono text-xs uppercase tracking-[0.22em] text-moss"
         >
-          Software by 一只肥羊
+          GlyphVoice · Software by 一只肥羊
         </motion.p>
 
         <motion.h1
@@ -25,14 +29,14 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.08, ease }}
           className="font-display mx-auto mt-6 max-w-4xl text-[clamp(44px,7vw,104px)] leading-[0.98] tracking-[-0.02em] text-inkdark"
         >
-          Write in a calm, focused space.
+          {flagship.tagline}
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.16, ease }}
-          className="mx-auto mt-7 max-w-xl text-lg text-inksoft"
+          className="mx-auto mt-7 max-w-2xl text-lg text-inksoft"
         >
           {flagship.description}
         </motion.p>
@@ -44,10 +48,10 @@ export default function Hero() {
           className="mt-10 flex flex-wrap items-center justify-center gap-3"
         >
           <Link
-            href={flagship.ctaHref}
+            href="#how-it-works"
             className="inline-flex items-center rounded-full bg-inkdark px-6 py-3 text-sm font-medium text-paper transition-opacity hover:opacity-90"
           >
-            {flagship.cta}
+            See how it works
           </Link>
           <Link
             href="/articles"
@@ -62,19 +66,11 @@ export default function Hero() {
         initial={{ opacity: 0, y: 48 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.9, delay: 0.32, ease }}
-        className="relative mx-auto mt-16 max-w-4xl"
+        id="glyphvoice-demo"
+        className="relative mx-auto mt-14 max-w-[1060px] scroll-mt-28 md:mt-16"
       >
-        <div className="overflow-hidden rounded-2xl border border-line shadow-float">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/screenshots/paper.svg"
-            alt="Paper writing app screenshot"
-            width={1200}
-            height={800}
-            className="block h-auto w-full"
-          />
-        </div>
-        <p className="font-mono mt-4 text-center text-[11px] uppercase tracking-[0.18em] text-inksoft">
+        <GlyphVoiceDemo />
+        <p className="font-mono mt-5 text-center text-[11px] uppercase tracking-[0.18em] text-inksoft">
           Fig. 01 — {flagship.figure}
         </p>
       </motion.div>

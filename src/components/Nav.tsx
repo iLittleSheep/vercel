@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 
 const links = [
-  { label: "Features", href: "/#features" },
+  { label: "GlyphVoice", href: "/#glyphvoice" },
+  { label: "Products", href: "/#paper" },
   { label: "Author", href: "/about" },
   { label: "Articles", href: "/articles" },
 ];
@@ -37,10 +38,10 @@ export default function Nav() {
 
         <div className="hidden md:block">
           <Link
-            href="/#get-paper"
+            href="/#glyphvoice-demo"
             className="inline-flex items-center rounded-full bg-inkdark px-4 py-2 text-sm font-medium text-paper transition-opacity hover:opacity-90"
           >
-            Get Paper
+            Watch the demo
           </Link>
         </div>
 
@@ -68,11 +69,11 @@ export default function Nav() {
             </Link>
           ))}
           <Link
-            href="/#get-paper"
+            href="/#glyphvoice-demo"
             onClick={() => setOpen(false)}
             className="mt-1 rounded-xl bg-inkdark px-3 py-2.5 text-center text-sm font-medium text-paper"
           >
-            Get Paper
+            Watch the demo
           </Link>
         </div>
       ) : null}

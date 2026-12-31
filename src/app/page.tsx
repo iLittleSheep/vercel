@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import GlyphVoiceDetails from "@/components/GlyphVoiceDetails";
 import FeatureSection, { type Feature } from "@/components/FeatureSection";
 import Stats from "@/components/Stats";
 import DarkCta from "@/components/DarkCta";
@@ -72,15 +73,16 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <GlyphVoiceDetails />
 
-      <section id="features" className="scroll-mt-28">
-        <div className="mx-auto max-w-6xl px-4 pb-8 pt-8 md:pt-16">
+      <section id="paper" className="scroll-mt-28 border-t border-line">
+        <div className="mx-auto max-w-6xl px-4 pb-8 pt-20 md:pt-28">
           <Reveal className="max-w-2xl">
             <p className="font-mono text-xs uppercase tracking-[0.22em] text-moss">
-              Features
+              02 · Paper
             </p>
             <h2 className="font-display mt-4 text-[clamp(28px,3.4vw,48px)] leading-[1.06] tracking-[-0.015em] text-inkdark">
-              Everything you need. Nothing you do not.
+              A calmer way to write. Everything you need, nothing you do not.
             </h2>
           </Reveal>
         </div>

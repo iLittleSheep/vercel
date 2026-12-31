@@ -6,22 +6,38 @@ export type Product = {
   features: string[];
   accent: string;
   accentSoft: string;
-  screenshot: string;
+  /** Static screenshot. GlyphVoice uses the live demo component instead. */
+  screenshot?: string;
   href: string;
   figure: string;
 };
 
 export const flagship = {
-  name: "Paper",
-  tagline: "A calmer way to write, plan, and publish.",
+  slug: "glyphvoice",
+  name: "GlyphVoice",
+  tagline: "Dictation that reads the page first.",
   description:
-    "Paper is a focused writing workspace that keeps your words in the center and everything else out of the way.",
-  cta: "Start writing free",
-  ctaHref: "#get-paper",
-  figure: "Paper 1.0 — the focused writing canvas",
+    "GlyphVoice is context-aware dictation for Mac. It reads what is on your screen, locks onto the technical terms, and corrects misheard words with a local model. Nothing leaves your machine.",
+  figure: "GlyphVoice — context-aware dictation for Mac",
 };
 
 export const products: Product[] = [
+  {
+    slug: "glyphvoice",
+    name: "GlyphVoice",
+    tagline: flagship.tagline,
+    description: flagship.description,
+    features: [
+      "Reads the page you are looking at",
+      "Locks onto technical terms and proper nouns",
+      "Speech recognition on the Neural Engine",
+      "Corrections from a local LLM on the GPU",
+    ],
+    accent: "#0A84FF",
+    accentSoft: "#DCE7F5",
+    href: "#glyphvoice",
+    figure: flagship.figure,
+  },
   {
     slug: "paper",
     name: "Paper",
